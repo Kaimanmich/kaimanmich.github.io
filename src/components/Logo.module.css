@@ -1,5 +1,18 @@
 .logo {
   display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mark {
+  display: block;
+  flex: none;
+  width: 56px;
+  height: 56px;
+}
+
+.word {
+  display: inline-flex;
   align-items: flex-start;
   font-family: var(--f-display);
   font-weight: 800;
