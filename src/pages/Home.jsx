@@ -47,7 +47,7 @@ export default function Home() {
           </div>
           <ServiceIndex />
           <RouterLink to="/diensten#maandelijks" className={`t-mono t-dim ${styles.monthly}`}>
-            <span>+ Hosting, updates &amp; domeinnaam — €49 per maand</span>
+            <span>+ Hosting, updates &amp; domeinnaam — €39 per maand</span>
             <span className="u-link">Bekijk de maandplannen</span>
             <Arrow />
           </RouterLink>

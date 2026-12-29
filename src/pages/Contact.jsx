@@ -5,7 +5,7 @@ import { LocalTime } from '../components/LocalTime.jsx';
 import { PageHero } from '../components/PageHero.jsx';
 import { Seo } from '../components/Seo.jsx';
 import { IMAGES, STUDIO } from '../data/content.js';
-import { pexelsProps } from '../lib/pexels.js';
+import { photoProps } from '../lib/photos.js';
 import styles from './Contact.module.css';
 
 export default function Contact() {
@@ -55,7 +55,7 @@ export default function Contact() {
           </ul>
 
           <div className={`photo ${styles.image}`}>
-            <ImageParallax {...pexelsProps(IMAGES.stairs, '(max-width: 900px) 60vw, 26vw', 1080)} alt="" loading="lazy" speed={0.18} ratio="4 / 5" />
+            <ImageParallax {...photoProps(IMAGES.stairs, '(max-width: 900px) 60vw, 26vw', 1080)} alt="" loading="lazy" speed={0.18} ratio="4 / 5" />
           </div>
         </aside>
 

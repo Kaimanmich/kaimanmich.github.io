@@ -1,5 +1,5 @@
 import { formatPrice } from '../data/content.js';
-import { pexelsProps } from '../lib/pexels.js';
+import { photoProps } from '../lib/photos.js';
 import { MagneticButton } from './MagneticButton.jsx';
 import styles from './ServiceRow.module.css';
 
@@ -56,7 +56,7 @@ export function ServiceRow({ service, index, open, onToggle }) {
           <span className={styles.toggle} aria-hidden="true" />
 
           <span className={`photo ${styles.peek}`} aria-hidden="true">
-            <img {...pexelsProps(service.image, '16vw', 720)} alt="" loading="lazy" />
+            <img {...photoProps(service.image, '16vw', 720)} alt="" loading="lazy" />
           </span>
         </button>
       </h3>
@@ -85,7 +85,7 @@ export function ServiceRow({ service, index, open, onToggle }) {
             <div className={styles.actionCol}>
               {service.note && <p className={styles.note}>{service.note}</p>}
               <a href="#maandelijks" className={`t-mono t-dim u-link ${styles.monthlyNote}`}>
-                + Hosting &amp; domeinnaam vanaf €49 per maand
+                + Hosting &amp; domeinnaam vanaf €39 per maand
               </a>
               <MagneticButton
                 to={`/contact?type=${slug}`}

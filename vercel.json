@@ -1,3 +1,11 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "redirects": [
+    { "source": "/services", "destination": "/diensten", "permanent": true },
+    { "source": "/projects", "destination": "/projecten", "permanent": true },
+    { "source": "/werk", "destination": "/projecten", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/:page(diensten|projecten|contact|privacy|cookies|voorwaarden){/}?", "destination": "/index.html" },
+    { "source": "/werk/:slug(house-of-baroque|riot-house|huisarts-claes|groenhof-tuinen){/}?", "destination": "/index.html" }
+  ]
 }

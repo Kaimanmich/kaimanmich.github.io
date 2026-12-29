@@ -25,6 +25,13 @@ const ROUTES = [
   { path: '/voorwaarden', priority: '0.2' },
 ];
 
+// Vercel only serves the routes listed in vercel.json; anything else gets 404.html with a real 404 status.
+const vercel = readFileSync(join(root, 'vercel.json'), 'utf8');
+for (const { path } of ROUTES) {
+  const name = path.split('/').pop();
+  if (name && !new RegExp(`[(|]${name}[|)]`).test(vercel)) throw new Error(`postbuild: ${path} is missing from the rewrites in vercel.json`);
+}
+
 // /diensten → diensten.html: GitHub Pages serves extensionless URLs from the matching .html file,
 // so deep links answer 200 with the app instead of a 404.
 const index = join(dist, 'index.html');

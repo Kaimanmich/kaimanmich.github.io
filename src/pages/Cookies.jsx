@@ -4,7 +4,7 @@ import styles from '../components/LegalLayout.module.css';
 import { Seo } from '../components/Seo.jsx';
 import { openConsentSettings } from '../lib/consent.js';
 
-// Every entry below was found on the running site (2026-10-02). Add a row — and gate the
+// Every entry below was found on the running site (2026-12-29). Add a row — and gate the
 // script through loadIfConsented() in lib/consent.js — before adding any new tool.
 const ITEMS = [
   {
@@ -20,20 +20,6 @@ const ITEMS = [
     purpose: 'Onthoudt dat je de aanbieding sloot, zodat ze een week wegblijft. Wordt pas bewaard als jij ze sluit.',
     category: 'Noodzakelijk (op jouw vraag)',
     duration: '7 dagen van kracht, blijft staan tot je ze wist',
-  },
-  {
-    name: '__cf_bm',
-    provider: 'Cloudflare, via Pexels (images.pexels.com)',
-    purpose: 'Beveiligt het netwerk dat de foto’s levert tegen bots.',
-    category: 'Noodzakelijk — derde partij',
-    duration: '30 minuten',
-  },
-  {
-    name: '_cfuvid',
-    provider: 'Cloudflare, via Pexels (images.pexels.com)',
-    purpose: 'Beveiliging en het eerlijk verdelen van verkeer op het fotonetwerk.',
-    category: 'Noodzakelijk — derde partij',
-    duration: 'Tot je je browser sluit',
   },
 ];
 
@@ -56,7 +42,7 @@ export default function Cookies() {
         label="Cookies"
         lines={['Cookie-', 'beleid.']}
         intro="Geen tracking, geen advertenties. Hieronder staat alles wat deze site in je browser bewaart — het is een korte lijst."
-        updated="20 oktober 2026"
+        updated="29 december 2026"
         sections={SECTIONS}
       >
         <LegalSection id="wat" n={1} title="Wat cookies zijn">
@@ -68,7 +54,7 @@ export default function Cookies() {
         </LegalSection>
 
         <LegalSection id="lijst" n={2} title="Wat deze site gebruikt">
-          <div className={styles.tableWrap}>
+          <div className={styles.tableWrap} tabIndex={0} role="region" aria-label="Overzicht van opslag in je browser">
             <table className={styles.table}>
               <thead>
                 <tr>
@@ -95,8 +81,9 @@ export default function Cookies() {
             </table>
           </div>
           <p>
-            De twee Cloudflare-cookies worden geplaatst door de dienst die een deel van onze foto’s levert, niet door
-            ons. Ze dienen alleen voor beveiliging. Meer over hoe die partijen met gegevens omgaan, staat in onze{' '}
+            Deze site plaatst zelf geen cookies en er worden ook geen cookies van derden geplaatst. De twee items
+            hierboven zijn lokale opslag: ze blijven in je browser en worden niet naar ons verstuurd. Hoe we met je
+            gegevens omgaan, staat in onze{' '}
             <RouterLink to="/privacy">privacyverklaring</RouterLink>.
           </p>
         </LegalSection>
@@ -104,7 +91,7 @@ export default function Cookies() {
         <LegalSection id="geen" n={3} title="Wat we niet gebruiken">
           <p>
             Geen Google Analytics, geen Meta- of TikTok-pixels, geen advertentie- of retargetingcookies, geen ingesloten
-            video’s of kaarten. De lettertypes staan op onze eigen server. De live demo’s van onze concepten plaatsen
+            video’s of kaarten. De lettertypes en foto’s laden we vanaf onze eigen website. De live demo’s van onze concepten plaatsen
             zelf geen cookies en bewaren niets in je browser; ze worden pas geladen als je erop klikt.
           </p>
           <p>

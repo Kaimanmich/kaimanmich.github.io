@@ -44,7 +44,7 @@ export default function Services() {
     <>
       <Seo
         title="Webdesign en websites op maat — Diensten en prijzen — Kaimanmich"
-        description="Websites op maat door Kaimanmich: landingspagina vanaf €295, bedrijfswebsite vanaf €750, premium website vanaf €1.500. Hosting met domeinnaam voor €49 per maand."
+        description="Websites op maat door Kaimanmich: landingspagina vanaf €295, bedrijfswebsite vanaf €750, premium website vanaf €1.500. Hosting met domeinnaam voor €39 per maand."
         path="/diensten"
       />
 

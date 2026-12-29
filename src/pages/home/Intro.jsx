@@ -5,7 +5,7 @@ import { ImageReveal, Parallax } from 'ui-kit';
 import { Arrow } from '../../components/Arrow.jsx';
 import { SectionHead } from '../../components/SectionHead.jsx';
 import { IMAGES } from '../../data/content.js';
-import { pexelsProps } from '../../lib/pexels.js';
+import { photoProps } from '../../lib/photos.js';
 import styles from './Intro.module.css';
 
 // The statement, grouped so single phrases can carry their own treatment.
@@ -84,7 +84,7 @@ export function Intro() {
           <figcaption className="t-mono t-dim">Fig. 01 — Beton, licht, ingetogenheid</figcaption>
           <Parallax speed={-0.12}>
             <ImageReveal
-              {...pexelsProps(IMAGES.concreteLines, '(max-width: 720px) 80vw, 30vw', 1080)}
+              {...photoProps(IMAGES.concreteLines, '(max-width: 720px) 80vw, 30vw', 1080)}
               loading="lazy"
               direction="up"
               ratio="3 / 4"

@@ -1,6 +1,6 @@
 import { ImageParallax } from 'ui-kit';
 import { IMAGES, STUDIO } from '../data/content.js';
-import { pexelsProps } from '../lib/pexels.js';
+import { photoProps } from '../lib/photos.js';
 import { CropMarks } from './CropMarks.jsx';
 import { MagneticButton } from './MagneticButton.jsx';
 import { RevealText } from './RevealText.jsx';
@@ -18,7 +18,7 @@ export function FinalCta({
   return (
     <section className={styles.cta} aria-labelledby={`cta-${index}`}>
       <div className={`photo ${styles.bg}`} aria-hidden="true">
-        <ImageParallax {...pexelsProps(image, '100vw')} alt="" speed={0.3} className={styles.bgImage} loading="lazy" />
+        <ImageParallax {...photoProps(image, '100vw')} alt="" speed={0.3} className={styles.bgImage} loading="lazy" />
       </div>
 
       <div className={`shell ${styles.inner}`}>

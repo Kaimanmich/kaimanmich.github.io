@@ -49,15 +49,15 @@ export const NAV = [
   { to: '/contact', label: 'Contact' },
 ];
 
-// Pexels photo ids — rendered through the Pexels CDN at the width needed.
+// Photos (source: Pexels) in public/photos; `max` = largest width available there. See lib/photos.js.
 export const IMAGES = {
-  concreteLines: { id: 13848642, alt: 'Monochrome betonnen gevel doorsneden door harde schaduwen en rechte lijnen' },
-  shadowWall: { id: 36969840, alt: 'Geometrische schaduwen op een getextureerde betonmuur' },
-  barbican: { id: 20875003, alt: 'Zwart-witbeeld van brutalistische torens van de Barbican Estate in Londen' },
-  curvedForm: { id: 29652324, alt: 'Gladde, abstracte gebogen vorm in grijstinten' },
-  spiral: { id: 30271356, alt: 'Brutalistische betonnen wenteltrap van onderen gefotografeerd, in zwart-wit' },
-  stairs: { id: 16130244, alt: 'Betonnen trap die oplost in het donker' },
-  shadowGeometry: { id: 9276243, alt: 'Geometrische architecturale schaduwen die een abstract patroon vormen' },
+  concreteLines: { file: 'betonlijnen', max: 1080, alt: 'Monochrome betonnen gevel doorsneden door harde schaduwen en rechte lijnen' },
+  shadowWall: { file: 'schaduwmuur', max: 720, alt: 'Geometrische schaduwen op een getextureerde betonmuur' },
+  barbican: { file: 'torens', max: 720, alt: 'Zwart-witbeeld van brutalistische torens van de Barbican Estate in Londen' },
+  curvedForm: { file: 'gebogen-vorm', max: 720, alt: 'Gladde, abstracte gebogen vorm in grijstinten' },
+  spiral: { file: 'wenteltrap', max: 1080, alt: 'Brutalistische betonnen wenteltrap van onderen gefotografeerd, in zwart-wit' },
+  stairs: { file: 'trap', max: 1920, alt: 'Betonnen trap die oplost in het donker' },
+  shadowGeometry: { file: 'schaduwpatroon', max: 1920, alt: 'Geometrische architecturale schaduwen die een abstract patroon vormen' },
 };
 
 export const SERVICES = [
@@ -111,7 +111,7 @@ export const MONTHLY = [
   {
     slug: 'hosting',
     label: 'Hosting',
-    price: 49,
+    price: 39,
     text: 'Je site online, veilig en up-to-date — zonder dat je er zelf naar moet omkijken.',
     includes: ['Snelle, beveiligde hosting met SSL', 'Technische updates en back-ups', 'Domeinnaam inbegrepen'],
   },

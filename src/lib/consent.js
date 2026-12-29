@@ -2,7 +2,7 @@ import { useSyncExternalStore } from 'react';
 
 // Cookie/storage consent, kept in localStorage as { analytics, timestamp, version }.
 // Bump POLICY_VERSION whenever the cookie policy changes: everyone is asked again.
-export const POLICY_VERSION = '2026-10-20';
+export const POLICY_VERSION = '2026-12-29';
 const KEY = 'kaimanmich-consent';
 
 export const CATEGORIES = [

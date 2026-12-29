@@ -3,9 +3,9 @@ import { LegalLayout, LegalSection } from '../components/LegalLayout.jsx';
 import { Seo } from '../components/Seo.jsx';
 import { STUDIO } from '../data/content.js';
 
-// Draft grounded in what this site actually does (audited 2026-10-20): no analytics or
-// marketing trackers, self-hosted fonts, a mailto contact form, two localStorage keys,
-// photos served from the Pexels CDN (Cloudflare), hosted on GitHub Pages. Not legal advice — have it reviewed.
+// Draft grounded in what this site actually does (audited 2026-12-29): no analytics or marketing
+// trackers, self-hosted fonts and photos, a mailto contact form, two localStorage keys, hosted on
+// Vercel (copy on GitHub Pages), DNS at TransIP, mail at Zoho (EU). Not legal advice — have it reviewed.
 const SECTIONS = [
   { id: 'wie', title: 'Wie we zijn' },
   { id: 'gegevens', title: 'Welke gegevens en waarom' },
@@ -29,7 +29,7 @@ export default function Privacy() {
         label="Privacy"
         lines={['Privacy-', 'verklaring.']}
         intro="Kort gezegd: we volgen je niet, we verkopen niets en we vragen alleen wat we nodig hebben om je te kunnen helpen."
-        updated="20 oktober 2026"
+        updated="29 december 2026"
         sections={SECTIONS}
       >
         <LegalSection id="wie" n={1} title="Wie we zijn">
@@ -94,26 +94,35 @@ export default function Privacy() {
           <p>We verkopen je gegevens nooit. We werken alleen met dienstverleners die nodig zijn om de site en onze communicatie te laten draaien:</p>
           <ul>
             <li>
-              <strong>GitHub Pages</strong> (GitHub, Inc., Verenigde Staten) host deze website. GitHub registreert
-              daarbij technische gegevens zoals je IP-adres om de dienst te beveiligen. GitHub is aangesloten bij het
-              EU-VS Data Privacy Framework, op basis waarvan gegevens rechtmatig naar de VS mogen worden doorgegeven.
+              <strong>Vercel</strong> (Vercel Inc., Verenigde Staten) host deze website op kaimanmich.be. Vercel verwerkt
+              daarbij technische gegevens zoals je IP-adres, browser en het tijdstip van je bezoek. Vercel is aangesloten
+              bij het EU-VS Data Privacy Framework, op basis waarvan gegevens rechtmatig naar de VS mogen worden
+              doorgegeven.
             </li>
             <li>
-              <strong>Onze e-maildienst</strong>: de dienstverlener die de mailbox voor {email} beheert, ontvangt de
-              berichten die je ons stuurt.
+              <strong>GitHub</strong> (GitHub, Inc., Verenigde Staten) bewaart de broncode van deze site en host een kopie
+              ervan op kaimanmich.github.io. Alleen als je die kopie bezoekt, verwerkt GitHub technische gegevens zoals je
+              IP-adres. Ook GitHub is aangesloten bij het EU-VS Data Privacy Framework.
+            </li>
+            <li>
+              <strong>Zoho Mail</strong> (Zoho Corporation B.V., Nederland) beheert de mailbox van {email} en verwerkt dus
+              de berichten die je ons stuurt. Onze mailbox staat in de Europese datacenters van Zoho. Voor technische
+              ondersteuning kan Zoho toegang geven aan medewerkers buiten de Europese Economische Ruimte, onder meer in
+              India; daarvoor gebruikt Zoho de modelcontractbepalingen van de Europese Commissie.
+            </li>
+            <li>
+              <strong>TransIP</strong> (Nederland) beheert onze domeinnaam. TransIP zorgt ervoor dat je browser onze site
+              vindt, maar krijgt de inhoud van je bezoek of je berichten niet te zien.
             </li>
             <li>
               <strong>Boekhouding en overheid</strong>: als je klant wordt, gaan facturatiegegevens naar wie onze
               boekhouding doet en naar de overheid wanneer de wet dat vereist (bijvoorbeeld de FOD Financiën).
             </li>
-            <li>
-              <strong>Pexels</strong> (via het netwerk van Cloudflare): een deel van de foto’s op deze site wordt
-              rechtstreeks van Pexels geladen. Daarbij komt je IP-adres bij Pexels en Cloudflare terecht, en plaatst
-              Cloudflare twee beveiligingscookies. Deze partijen kunnen gegevens buiten de Europese Economische Ruimte
-              verwerken; zie hun eigen privacybeleid.
-            </li>
           </ul>
-          <p>De lettertypes van deze site staan op onze eigen server; daarvoor wordt niets naar derden gestuurd.</p>
+          <p>
+            De lettertypes en foto’s van deze site laden we vanaf onze eigen website. De foto’s komen oorspronkelijk van
+            Pexels, maar je browser maakt daar geen verbinding mee.
+          </p>
           <p>
             <strong>Live demo’s van onze concepten.</strong> Op de pagina van elk concept kun je een live demo openen.
             Die wordt pas geladen als je daar zelf op klikt. De demo’s van The House of Baroque en Riot House laden dan
@@ -129,15 +138,20 @@ export default function Privacy() {
               <strong>Contactaanvragen</strong> zonder vervolg: tot 12 maanden na het laatste contact.
             </li>
             <li>
-              <strong>Klant- en facturatiegegevens</strong>: 7 jaar, zoals de Belgische boekhoudwetgeving vereist.
+              <strong>Klant- en facturatiegegevens</strong>: 7 jaar volgens de Belgische boekhoudwetgeving, en tot 10 jaar
+              voor facturen en andere stukken die we voor de btw en de belastingen moeten bewaren.
             </li>
             <li>
-              <strong>Serverlogs</strong>: wij hebben er geen toegang toe; GitHub bewaart ze zolang dat nodig is voor de
-              beveiliging van zijn dienst, volgens het{' '}
+              <strong>Serverlogs</strong>: Vercel en GitHub bewaren die zolang dat nodig is om hun dienst te leveren en te
+              beveiligen, volgens het{' '}
+              <a href="https://vercel.com/legal/privacy-notice" target="_blank" rel="noreferrer">
+                privacybeleid van Vercel
+              </a>{' '}
+              en het{' '}
               <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noreferrer">
                 privacybeleid van GitHub
               </a>
-              .
+              . Zelf houden we er geen kopie van bij.
             </li>
             <li>
               <strong>Opslag in je browser</strong>: tot je die zelf wist; zie het{' '}

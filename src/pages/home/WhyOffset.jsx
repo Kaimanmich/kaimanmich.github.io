@@ -5,7 +5,7 @@ import { MagneticButton } from '../../components/MagneticButton.jsx';
 import { RevealText } from '../../components/RevealText.jsx';
 import { SectionHead } from '../../components/SectionHead.jsx';
 import { IMAGES } from '../../data/content.js';
-import { pexelsProps } from '../../lib/pexels.js';
+import { photoProps } from '../../lib/photos.js';
 import styles from './WhyOffset.module.css';
 
 const REFUSALS = [
@@ -59,7 +59,7 @@ export function WhyOffset() {
 
           <div ref={imageRef} className={`photo ${styles.image}`}>
             <ImageParallax
-              {...pexelsProps(IMAGES.spiral, '(max-width: 720px) 70vw, 32vw', 1080)}
+              {...photoProps(IMAGES.spiral, '(max-width: 720px) 70vw, 32vw', 1080)}
               loading="lazy"
               speed={0.2}
               ratio="4 / 5"
